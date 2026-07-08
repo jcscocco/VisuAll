@@ -1,0 +1,47 @@
+Diagnostico VisuAll
+Treino: C:\Users\julio\Downloads\Codes\VisuAll_Android\VisuAll_Android\visuall_app\training_exports\visuall_training_20260630_002239
+Modelo: C:\Users\julio\Downloads\Codes\VisuAll_Android\VisuAll_Android\visuall_app\model_exports\phone_retrain_20260630_002241
+
+Decisao: NAO APLICAR
+Motivo: letras criticas ainda nao chegaram ao basico
+Modelos obrigatorios: OK
+Basico: 1/26
+Forte: 0/26
+
+Letras criticas
+- E: 0/96 SEM DADOS
+- I: 0/96 SEM DADOS
+- U: 0/96 SEM DADOS
+- J: 0/96 SEM DADOS
+- X: 0/96 SEM DADOS
+
+Proximas coletas
+E I U J X A B C D F G H
+
+Tabela completa
+A: 28 BASICO
+B: 0 SEM DADOS
+C: 0 SEM DADOS
+D: 0 SEM DADOS
+E: 0 SEM DADOS
+F: 0 SEM DADOS
+G: 0 SEM DADOS
+H: 0 SEM DADOS
+I: 0 SEM DADOS
+J: 0 SEM DADOS
+K: 0 SEM DADOS
+L: 0 SEM DADOS
+M: 0 SEM DADOS
+N: 0 SEM DADOS
+O: 0 SEM DADOS
+P: 0 SEM DADOS
+Q: 0 SEM DADOS
+R: 0 SEM DADOS
+S: 0 SEM DADOS
+T: 0 SEM DADOS
+U: 0 SEM DADOS
+V: 0 SEM DADOS
+W: 0 SEM DADOS
+X: 0 SEM DADOS
+Y: 0 SEM DADOS
+Z: 0 SEM DADOS

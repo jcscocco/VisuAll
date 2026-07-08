@@ -1,0 +1,5 @@
+Verificacao ONNX VisuAll
+Pasta: model_exports\phone_retrain_20260630_021304
+
+static_model.onnx: OK | features esperadas: 42 | entradas: landmarks_input | saidas: label, probabilities
+dynamic_model.onnx: OK | features esperadas: 420 | entradas: landmarks_input | saidas: label, probabilities

@@ -1,0 +1,8 @@
+Importacao Drive VisuAll
+Entrada: C:\Users\julio\Downloads\Codes\VisuAll_Android\VisuAll_Android\visuall_app\drive_exports\VisuAll - FIAP Challenge
+Saida: C:\Users\julio\Downloads\Codes\VisuAll_Android\VisuAll_Android\visuall_app\training_exports\visuall_training_drive_20260630_015204
+
+Estatico: 6 ok | 0 falhas
+Estatico por letra: E:2 I:2 U:2
+Dinamico: 2 ok | 2 falhas
+Dinamico por letra: J:2

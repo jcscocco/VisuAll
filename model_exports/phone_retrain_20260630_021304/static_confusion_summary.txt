@@ -1,0 +1,19 @@
+Matriz de confusao STATIC
+
+Principais confusoes:
+- R virou U: 2
+- N virou M: 2
+- E virou S: 2
+- W virou S: 1
+- V virou U: 1
+- U virou R: 1
+- S virou U: 1
+- S virou D: 1
+- P virou Q: 1
+- N virou P: 1
+- M virou Q: 1
+- F virou T: 1
+- F virou B: 1
+- E virou B: 1
+- A virou S: 1
+- A virou G: 1

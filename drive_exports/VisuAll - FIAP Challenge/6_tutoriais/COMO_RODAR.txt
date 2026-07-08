@@ -1,0 +1,69 @@
+========================================
+VisuAll - Como rodar o projeto
+========================================
+
+REQUISITOS
+----------
+- Python 3.9 instalado (https://www.python.org/downloads/release/python-3913/)
+  Na instalação, MARQUE a opção "Add Python to PATH"
+- Webcam funcionando
+
+
+PASSO 1 - Instalar as bibliotecas
+----------------------------------
+Abra o PowerShell ou CMD na pasta do projeto e rode:
+
+pip install opencv-python
+pip install mediapipe
+pip install scikit-learn
+pip install pandas
+pip install websockets
+pip install numpy
+
+
+PASSO 2 - Rodar o backend
+-------------------------
+No terminal, dentro da pasta do projeto, rode:
+
+python app_backend.py
+
+Deve aparecer:
+✅ Modelo carregado: modelo_novo.pkl
+✅ Câmera aberta
+🚀 Servidor rodando
+
+Se der erro de protobuf ou tensorflow, ignore.
+
+
+PASSO 3 - Abrir o site
+----------------------
+Com o backend rodando, abra o arquivo app_frontend.html
+no navegador (clique duas vezes).
+
+A câmera vai aparecer no site e começar a reconhecer letras.
+
+
+COMANDOS DO SITE
+----------------
+- Espaço:   adiciona espaço na frase
+- Apagar:   remove a última letra
+- Limpar:   apaga a frase inteira
+
+
+ARQUIVOS NECESSÁRIOS
+--------------------
+- app_backend.py       (servidor Python)
+- app_frontend.html    (interface web)
+- modelo_novo.pkl      (modelo treinado - NÃO MEXER)
+
+
+PROBLEMAS COMUNS
+----------------
+* "Câmera não detectada": feche outros programas usando a webcam
+  (Zoom, Teams, Discord, Meet, OBS etc.)
+
+* Erro "No module named X": rode novamente
+  pip install X
+
+* Site não carrega a câmera: verifique se o backend está rodando
+  no terminal SEM erros.

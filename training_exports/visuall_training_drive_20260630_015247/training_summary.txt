@@ -1,0 +1,36 @@
+Resumo de treino VisuAll
+Pasta: C:\Users\julio\Downloads\Codes\VisuAll_Android\VisuAll_Android\visuall_app\training_exports\visuall_training_drive_20260630_015247
+
+Letra | Amostras | Status
+------|----------|-------
+    A |        0 | sem dados
+    B |        0 | sem dados
+    C |        0 | sem dados
+    D |        0 | sem dados
+    E |      700 | FORTE
+    F |        0 | sem dados
+    G |        0 | sem dados
+    H |        0 | sem dados
+    I |      700 | FORTE
+    J |       49 | BASICO, ideal +47
+    K |        0 | sem dados
+    L |        0 | sem dados
+    M |        0 | sem dados
+    N |        0 | sem dados
+    O |        0 | sem dados
+    P |        0 | sem dados
+    Q |        0 | sem dados
+    R |        0 | sem dados
+    S |        0 | sem dados
+    T |        0 | sem dados
+    U |      700 | FORTE
+    V |        0 | sem dados
+    W |        0 | sem dados
+    X |        0 | sem dados
+    Y |        0 | sem dados
+    Z |        0 | sem dados
+
+Basico: 4/26 (15%)
+Forte: 3/26
+Total de linhas: 2149
+Proximas letras: A B C D F G H K L M N O

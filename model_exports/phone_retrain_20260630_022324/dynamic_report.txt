@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+           H       1.00      0.99      0.99        85
+           J       1.00      0.99      0.99       140
+           K       0.99      1.00      0.99       140
+           X       1.00      1.00      1.00       140
+           Z       0.99      1.00      0.99        90
+
+    accuracy                           0.99       595
+   macro avg       0.99      0.99      0.99       595
+weighted avg       1.00      0.99      0.99       595

@@ -1,0 +1,62 @@
+Contagem real usada no treino
+Treino: training_exports\visuall_training_merged_20260701_011340
+Peso dos dados do celular/Drive: 10
+Limite por classe: 700
+
+Estatico:
+- A: 700
+- B: 700
+- C: 700
+- D: 700
+- E: 700
+- F: 700
+- G: 700
+- I: 700
+- L: 700
+- M: 700
+- N: 700
+- O: 700
+- P: 700
+- Q: 700
+- R: 700
+- S: 700
+- T: 700
+- U: 700
+- V: 700
+- W: 700
+- Y: 700
+
+Dinamico:
+- H: 700
+- J: 700
+- K: 700
+- X: 700
+- Z: 700
+
+Total por letra:
+- A: 700
+- B: 700
+- C: 700
+- D: 700
+- E: 700
+- F: 700
+- G: 700
+- H: 700
+- I: 700
+- J: 700
+- K: 700
+- L: 700
+- M: 700
+- N: 700
+- O: 700
+- P: 700
+- Q: 700
+- R: 700
+- S: 700
+- T: 700
+- U: 700
+- V: 700
+- W: 700
+- X: 700
+- Y: 700
+- Z: 700

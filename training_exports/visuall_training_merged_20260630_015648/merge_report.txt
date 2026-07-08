@@ -1,0 +1,15 @@
+Merge de treino VisuAll
+Saida: training_exports\visuall_training_merged_20260630_015648
+
+Entradas:
+- training_exports\visuall_training_20260630_004249
+- training_exports\visuall_training_drive_20260630_015247
+
+Amostras por letra:
+- A: 28
+- E: 700
+- I: 700
+- J: 49
+- U: 700
+
+Total: 2177

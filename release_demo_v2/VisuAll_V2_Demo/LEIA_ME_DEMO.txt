@@ -1,0 +1,23 @@
+VisuAll V2 - pacote de demonstracao
+
+Arquivos:
+- VisuAll_V2_Demo.apk: app Android instalavel para teste.
+- VisuAll_V2_Guia_Demo.pdf: guia com funcoes, roteiro de apresentacao e limitacoes honestas.
+- VisuAll_V2_Demo_Rapido.mp4: video vertical curto para abrir a reuniao ou mandar no grupo.
+
+Como instalar:
+1. Envie o APK como arquivo/documento, de preferencia por Drive/OneDrive.
+2. No Android, abra o APK e permita instalar app de fonte desconhecida.
+3. Abra o app VisuAll e permita acesso a camera.
+
+Melhor demo:
+1. Mostrar camera inicial.
+2. Entrar no modo Libras.
+3. Demonstrar A e L.
+4. Demonstrar J ou Z com movimento.
+5. Mostrar Responder com texto/voz.
+6. Mostrar Historico.
+7. Mostrar Calibrar e explicar que melhora a IA com dados reais.
+
+Observacao:
+Esta V2 e um prototipo funcional. Letras de movimento e modo corpo ainda precisam de mais videos/amostras reais para ficar no nivel de produto final.

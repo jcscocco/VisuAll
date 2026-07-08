@@ -1,0 +1,36 @@
+Resumo de treino VisuAll
+Pasta: training_exports\visuall_training_20260630_001141
+
+Letra | Amostras | Status
+------|----------|-------
+    A |       28 | BASICO, ideal +68
+    B |        0 | sem dados
+    C |        0 | sem dados
+    D |        0 | sem dados
+    E |        0 | sem dados
+    F |        0 | sem dados
+    G |        0 | sem dados
+    H |        0 | sem dados
+    I |        0 | sem dados
+    J |        0 | sem dados
+    K |        0 | sem dados
+    L |        0 | sem dados
+    M |        0 | sem dados
+    N |        0 | sem dados
+    O |        0 | sem dados
+    P |        0 | sem dados
+    Q |        0 | sem dados
+    R |        0 | sem dados
+    S |        0 | sem dados
+    T |        0 | sem dados
+    U |        0 | sem dados
+    V |        0 | sem dados
+    W |        0 | sem dados
+    X |        0 | sem dados
+    Y |        0 | sem dados
+    Z |        0 | sem dados
+
+Basico: 1/26 (3%)
+Forte: 0/26
+Total de linhas: 28
+Proximas letras: B C D E F G H I J K L M

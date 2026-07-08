@@ -1,0 +1,47 @@
+Diagnostico VisuAll
+Treino: training_exports\visuall_training_merged_20260630_021254
+Modelo: model_exports\phone_retrain_20260630_021304
+
+Decisao: NAO APLICAR
+Motivo: letras criticas ainda nao chegaram ao basico
+Modelos obrigatorios: OK
+Basico: 24/26
+Forte: 21/26
+
+Letras criticas
+- E: 300/96 FORTE
+- I: 300/96 FORTE
+- U: 300/96 FORTE
+- J: 49/96 BASICO
+- X: 0/96 SEM DADOS
+
+Proximas coletas
+J X H K Z
+
+Tabela completa
+A: 328 FORTE
+B: 300 FORTE
+C: 300 FORTE
+D: 300 FORTE
+E: 300 FORTE
+F: 300 FORTE
+G: 300 FORTE
+H: 21 INICIO
+I: 300 FORTE
+J: 49 BASICO
+K: 55 BASICO
+L: 300 FORTE
+M: 300 FORTE
+N: 300 FORTE
+O: 300 FORTE
+P: 300 FORTE
+Q: 300 FORTE
+R: 300 FORTE
+S: 300 FORTE
+T: 300 FORTE
+U: 300 FORTE
+V: 300 FORTE
+W: 300 FORTE
+X: 0 SEM DADOS
+Y: 300 FORTE
+Z: 49 BASICO

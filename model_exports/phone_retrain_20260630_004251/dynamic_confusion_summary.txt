@@ -1,0 +1,8 @@
+Matriz de confusao DYNAMIC
+
+Principais confusoes:
+- J virou Z: 2
+- X virou K: 1
+- J virou X: 1
+- H virou Z: 1
+- H virou J: 1

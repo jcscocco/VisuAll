@@ -1,0 +1,93 @@
+{
+  "root": "C:\\Users\\julio\\Downloads\\Codes\\VisuAll_Android\\VisuAll_Android\\visuall_app\\drive_exports\\VisuAll - FIAP Challenge",
+  "created_at": "2026-06-30T01:16:35",
+  "photos_root": "C:\\Users\\julio\\Downloads\\Codes\\VisuAll_Android\\VisuAll_Android\\visuall_app\\drive_exports\\VisuAll - FIAP Challenge\\7_fotos",
+  "dynamic_root": "C:\\Users\\julio\\Downloads\\Codes\\VisuAll_Android\\VisuAll_Android\\visuall_app\\drive_exports\\VisuAll - FIAP Challenge\\5_videos_dinamicas",
+  "static_images": {
+    "train": {
+      "A": 2014,
+      "B": 1998,
+      "C": 1948,
+      "D": 1927,
+      "E": 1999,
+      "F": 1795,
+      "G": 1797,
+      "H": 0,
+      "I": 1857,
+      "J": 0,
+      "K": 0,
+      "L": 1838,
+      "M": 1827,
+      "N": 1844,
+      "O": 1837,
+      "P": 1782,
+      "Q": 1804,
+      "R": 1832,
+      "S": 1827,
+      "T": 1754,
+      "U": 1835,
+      "V": 1829,
+      "W": 1820,
+      "X": 0,
+      "Y": 1705,
+      "Z": 0
+    },
+    "test": {
+      "A": 579,
+      "B": 562,
+      "C": 583,
+      "D": 550,
+      "E": 574,
+      "F": 450,
+      "G": 550,
+      "H": 0,
+      "I": 550,
+      "J": 0,
+      "K": 0,
+      "L": 550,
+      "M": 550,
+      "N": 550,
+      "O": 550,
+      "P": 550,
+      "Q": 550,
+      "R": 550,
+      "S": 550,
+      "T": 550,
+      "U": 550,
+      "V": 550,
+      "W": 550,
+      "X": 0,
+      "Y": 550,
+      "Z": 0
+    }
+  },
+  "dynamic_videos": {
+    "H": 50,
+    "J": 51,
+    "K": 57,
+    "X": 0,
+    "Z": 49
+  },
+  "critical": {
+    "E": {
+      "static_images": 2573,
+      "dynamic_videos": 0
+    },
+    "I": {
+      "static_images": 2407,
+      "dynamic_videos": 0
+    },
+    "U": {
+      "static_images": 2385,
+      "dynamic_videos": 0
+    },
+    "J": {
+      "static_images": 0,
+      "dynamic_videos": 51
+    },
+    "X": {
+      "static_images": 0,
+      "dynamic_videos": 0
+    }
+  }
+}

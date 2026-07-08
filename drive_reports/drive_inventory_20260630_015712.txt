@@ -1,0 +1,48 @@
+Inventario do Drive VisuAll
+Pasta local: C:\Users\julio\Downloads\Codes\VisuAll_Android\VisuAll_Android\visuall_app\drive_exports\VisuAll - FIAP Challenge
+Fotos: C:\Users\julio\Downloads\Codes\VisuAll_Android\VisuAll_Android\visuall_app\drive_exports\VisuAll - FIAP Challenge\7_fotos
+Videos dinamicos: C:\Users\julio\Downloads\Codes\VisuAll_Android\VisuAll_Android\visuall_app\drive_exports\VisuAll - FIAP Challenge\5_videos_dinamicas
+
+Letras criticas
+- E: 2573 imagens estaticas | 0 videos dinamicos
+- I: 2407 imagens estaticas | 0 videos dinamicos
+- U: 2385 imagens estaticas | 0 videos dinamicos
+- J: 0 imagens estaticas | 51 videos dinamicos
+- X: 0 imagens estaticas | 0 videos dinamicos
+
+Fotos por letra
+Letra | Train | Test | Total
+------|-------|------|------
+    A |  2014 |  579 |  2593
+    B |  1998 |  562 |  2560
+    C |  1948 |  583 |  2531
+    D |  1927 |  550 |  2477
+    E |  1999 |  574 |  2573
+    F |  1795 |  450 |  2245
+    G |  1797 |  550 |  2347
+    H |     0 |    0 |     0
+    I |  1857 |  550 |  2407
+    J |     0 |    0 |     0
+    K |     0 |    0 |     0
+    L |  1838 |  550 |  2388
+    M |  1827 |  550 |  2377
+    N |  1844 |  550 |  2394
+    O |  1837 |  550 |  2387
+    P |  1782 |  550 |  2332
+    Q |  1804 |  550 |  2354
+    R |  1832 |  550 |  2382
+    S |  1827 |  550 |  2377
+    T |  1754 |  550 |  2304
+    U |  1835 |  550 |  2385
+    V |  1829 |  550 |  2379
+    W |  1820 |  550 |  2370
+    X |     0 |    0 |     0
+    Y |  1705 |  550 |  2255
+    Z |     0 |    0 |     0
+
+Videos dinamicos
+- H: 50
+- J: 51
+- K: 57
+- X: 0
+- Z: 49

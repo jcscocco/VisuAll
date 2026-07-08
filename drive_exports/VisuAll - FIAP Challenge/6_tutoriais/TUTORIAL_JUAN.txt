@@ -1,0 +1,126 @@
+================================================
+TUTORIAL PARA O JUAN - ADICIONAR DADOS NOVOS
+================================================
+
+Aqui está como você adiciona NOVOS DADOS ao modelo:
+- Vídeos do grupo
+- Datasets de bibliotecas/sites externos
+
+
+==================================================
+PASSO 1 - INSTALAR FFMPEG (1ª vez só)
+==================================================
+
+O ffmpeg vai extrair frames dos vídeos do grupo.
+
+1) Abra o PowerShell como ADMINISTRADOR
+
+2) Cole e rode:
+
+   winget install ffmpeg
+
+3) Feche e reabra o PowerShell
+
+4) Teste:
+
+   ffmpeg -version
+
+   Se aparecer informação, deu certo.
+
+
+==================================================
+PASSO 2 - PROCESSAR VÍDEOS DO GRUPO
+==================================================
+
+Quando o grupo te mandar os vídeos, faça:
+
+1) Crie uma pasta chamada "videos_grupo" na pasta do projeto
+
+2) Coloque cada vídeo na subpasta da letra:
+
+   videos_grupo/
+     A/
+       maria.mp4
+       joao.mp4
+     B/
+       maria.mp4
+     C/
+       ...
+
+3) Rode o script processar_videos.py
+   (vou criar pra você abaixo)
+
+   python processar_videos.py
+
+   Ele vai extrair 10 frames por segundo de cada vídeo
+   e salvar em archive/train/<LETRA>/
+
+4) Depois, retreina o modelo:
+
+   python treinar_novo.py
+
+
+==================================================
+PASSO 3 - ADICIONAR DATASETS DA INTERNET
+==================================================
+
+Toda vez que achar um dataset novo (Kaggle, GitHub, etc.):
+
+1) Baixe e descompacte o arquivo
+
+2) Veja o formato:
+   - Se for IMAGENS organizadas por letra (tipo o do Kaggle):
+     Copie as imagens pra archive/train/<LETRA>/
+
+   - Se for CSV com landmarks:
+     Me chame que eu adapto o script
+
+   - Se for VÍDEOS:
+     Use o mesmo passo 2 acima
+
+3) Rode:
+
+   python treinar_novo.py
+
+
+==================================================
+PASSO 4 - APLICAR O NOVO MODELO
+==================================================
+
+Quando terminar o treino:
+- O arquivo modelo_novo.pkl é sobrescrito automaticamente
+- Basta rodar python app_backend.py de novo
+- O backend já carrega o modelo atualizado
+
+
+==================================================
+DICAS PRA NÃO PERDER PROGRESSO
+==================================================
+
+* SEMPRE faça BACKUP do modelo_novo.pkl antes de retreinar
+  Renomeie pra modelo_backup_v1.pkl, etc.
+  Se o novo treino piorar, é só voltar.
+
+* Acompanhe a acurácia depois do treino
+  Se cair muito (abaixo de 95%), algo deu errado nos dados.
+
+* Mais dados ≠ sempre melhor
+  Dados RUINS (mão fora do enquadramento, fundo muito 
+  bagunçado) podem PIORAR o modelo. Filtre antes.
+
+
+==================================================
+RESUMO DOS COMANDOS
+==================================================
+
+Coletar pelo seu webcam:
+    python coletar_novo.py
+
+Processar vídeos do grupo:
+    python processar_videos.py
+
+Retreinar o modelo:
+    python treinar_novo.py
+
+Rodar o servidor:
+    python app_backend.py

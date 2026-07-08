@@ -1,0 +1,48 @@
+Diagnostico VisuAll
+Treino: training_exports\visuall_training_merged_20260630_021254
+Modelo: model_exports\phone_retrain_20260630_022324
+
+Decisao: PODE TESTAR
+Motivo: base de treino suficiente para testar no aparelho
+Fonte das contagens: modelo treinado
+Modelos obrigatorios: OK
+Basico: 26/26
+Forte: 26/26
+
+Letras criticas
+- E: 700/96 FORTE
+- I: 700/96 FORTE
+- U: 700/96 FORTE
+- J: 700/96 FORTE
+- X: 700/96 FORTE
+
+Proximas coletas
+todas fortes
+
+Tabela completa
+A: 700 FORTE
+B: 700 FORTE
+C: 700 FORTE
+D: 700 FORTE
+E: 700 FORTE
+F: 700 FORTE
+G: 700 FORTE
+H: 422 FORTE
+I: 700 FORTE
+J: 700 FORTE
+K: 700 FORTE
+L: 700 FORTE
+M: 700 FORTE
+N: 700 FORTE
+O: 700 FORTE
+P: 700 FORTE
+Q: 700 FORTE
+R: 700 FORTE
+S: 700 FORTE
+T: 700 FORTE
+U: 700 FORTE
+V: 700 FORTE
+W: 700 FORTE
+X: 700 FORTE
+Y: 700 FORTE
+Z: 449 FORTE
