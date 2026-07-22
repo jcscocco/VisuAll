@@ -29,6 +29,7 @@ import androidx.core.content.ContextCompat
 import androidx.core.content.FileProvider
 import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
+import androidx.navigation.NavOptions
 import androidx.navigation.fragment.findNavController
 import com.visuall.app.R
 import com.visuall.app.databinding.FragmentLibrasBinding
@@ -1020,9 +1021,17 @@ class LibrasFragment : Fragment(), TextToSpeech.OnInitListener {
         } finally {
             if (isAdded && view != null) {
                 val navController = findNavController()
-                val voltouParaCamera = navController.popBackStack(R.id.nav_camera, false)
-                if (!voltouParaCamera && navController.currentDestination?.id == R.id.nav_libras) {
-                    navController.navigate(R.id.action_libras_to_camera)
+                if (navController.currentDestination?.id != R.id.nav_camera) {
+                    navController.navigate(
+                        R.id.nav_camera,
+                        null,
+                        NavOptions.Builder()
+                            .setLaunchSingleTop(true)
+                            .setPopUpTo(R.id.nav_camera, true)
+                            .setEnterAnim(R.anim.fade_in)
+                            .setExitAnim(R.anim.slide_out_down)
+                            .build()
+                    )
                 }
             }
         }
